@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eeeeee;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        form {
+            background-color: white;
+            width: 350px;
+            margin: auto;
+            padding: 25px;
+            border: 1px solid gray;
+        }
+
+        input, select, textarea {
+            margin-top: 5px;
+            margin-bottom: 12px;
+        }
+    </style>
+
+,<style>
+   body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(15, 25, 100);
+    background-image: radial-gradient(lightblue 1px, transparent 1px);
+    background-size: 30px 30px;
+    min-height: 100vh;
+    padding: 20px 0;
+}
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 30px;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 5px rgb(0, 30, 128);
+}
+
+form {
+    background-color: white;
+    width: 350px;
+    margin: auto;
+    padding: 25px;
+    border: 2px solid white;
+    border-radius: 5px;
+    box-shadow: 0 10px 30px rgb(56, 191, 244);
+    box-sizing: content-box;
+}
+
+label {
+    color: rgb(18, 64, 99);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+input:not([type="radio"]):not([type="checkbox"]):not([type="submit"]):not([type="reset"]):not([type="file"]),
+select,
+textarea {
+    padding: 9px;
+    border: 1px solid rgb(17, 172, 224);
+    border-radius: 20px;
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: rgb(4, 118, 225);
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background: linear-gradient(90deg, #0c32efab, #294dc1);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background: rgb(24, 9, 160);
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>REGISTRATION FORM</h1>
+
+<form onsubmit="alert('Registration successfully submitted!');">
+
+    <label>First Name:</label>
+    <br>
+    <input type="text" name="firstname" required placeholder="First name">
+    <br>
+
+    <label>Last Name:</label>
+    <br>
+    <input type="text" name="lastname" required placeholder="Last name">
+    <br>
+
+    <label>Username:</label>
+    <br>
+    <input type="text" name="username" minlength="5" maxlength="12" required placeholder="Username">
+    <br>
+
+    <label>Password:</label>
+    <br>
+    <input type="password" name="password" minlength="8" maxlength="16" required placeholder="Password">
+    <br>
+
+    <label>Confirm Password:</label>
+    <br>
+    <input type="password" name="confirm_password" minlength="8" maxlength="16" required placeholder="Confirm Password">
+    <br>
+
+    <label>Email:</label>
+    <br>
+    <input type="email" name="email" required placeholder="Email address">
+    <br>
+
+    <label>Mobile Number:</label>
+    <br>
+    <input type="number" name="mobile" required placeholder="Mobile number">
+    <br>
+
+    <label>Gender:</label>
+    <br>
+    <input type="radio" name="gender" value="Male" required> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <br><br>
+
+    <label>Language Spoken:</label>
+    <br>
+    <input type="checkbox" name="language" value="Cebuano"> Cebuano
+    <br>
+    <input type="checkbox" name="language" value="Tagalog"> Tagalog
+    <br>
+    <input type="checkbox" name="language" value="English"> English
+    <br>
+    <input type="checkbox" name="language" value="Others"> Others
+    <br><br>
+
+    <label>Religion:</label>
+    <br>
+    <select name="religion" required>
+        <option value="">Select Religion</option>
+        <option>Roman Catholic</option>
+        <option>Christian</option>
+        <option>Islam</option>
+        <option>INC</option>
+        <option>Others</option>
+    </select>
+    <br>
+
+    <label>Address:</label>
+    <br>
+    <textarea name="address" rows="4" cols="30"></textarea>
+    <br>
+
+    <label>Date of Birth:</label>
+    <br>
+    <input type="date" name="birthday" required>
+    <br>
+
+    <label>Upload Resume or Display Picture:</label>
+    <br>
+    <input type="file" name="file">
+    <br><br>
+
+    <input type="submit" value="Submit">
+
+    <input type="reset" value="Clear">
+
+</form>
+
+</body>
+</html>
